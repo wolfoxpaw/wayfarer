@@ -2,6 +2,15 @@
 
 A gamified, dark-fantasy habit tracker that runs in your browser or on your phone. Complete habits and to-dos to earn gold and XP, level up, travel a looping road of 21 locations, and collect 32 pixel-art companions.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/todo-dark.png" width="23%" alt="To-Do tab, dark theme">
+  <img src="screenshots/shop.png" width="23%" alt="Companion shop">
+  <img src="screenshots/pack.png" width="23%" alt="Pack with the equipped companion">
+  <img src="screenshots/todo-light.png" width="23%" alt="To-Do tab, light theme">
+</p>
+
 ## Features
 
 - **To-Do, Habits and Lists** tabs, with drag-to-reorder (hold the ⠿ handle)
